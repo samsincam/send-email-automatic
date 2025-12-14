@@ -1,0 +1,16 @@
+# Dependencies for Email Sender Application
+# No additional packages required as all modules used are part of Python standard library
+# This file is created for documentation purposes
+
+# Required Python modules (built-in):
+# - smtplib (for SMTP email sending)
+# - csv (for reading CSV files)
+# - os (for file operations)
+# - email.mime.text and email.mime.multipart (for email formatting)
+# - datetime (for timestamp operations)
+# - tkinter (for GUI - included with Python)
+# - threading (for background operations)
+
+# Optional but recommended:
+# - pandas (for advanced CSV handling)
+# - openpyxl (for Excel file support) 
